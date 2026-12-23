@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="srtkit_merged.gif" alt="Late subtitles vs in sync with srtkit" width="720">
+</div>
 # srtkit
 
 A small, dependency-free command line tool for fixing `.srt` subtitle files.
