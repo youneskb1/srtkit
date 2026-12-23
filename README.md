@@ -40,3 +40,10 @@ pytest
 ## License
 
 MIT
+# srtkit
+
+Fix timing, overlaps and encoding in .srt subtitle files.
+
+| Without srtkit | With srtkit |
+|---|---|
+| ![Late subtitles](srtkit_late.png) | ![Subtitles in sync](srtkit_in_sync.png) |
